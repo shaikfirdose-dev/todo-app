@@ -1,0 +1,10 @@
+# The Vite + React app lives in the todo-app/ subfolder.
+[build]
+  base = "todo-app"
+  # Install from the lockfile first so the build has vite and its plugins.
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 and @rolldown/plugin-babel require Node >= 22.12.
+  NODE_VERSION = "22"
