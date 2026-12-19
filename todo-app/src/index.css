@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    color: white;
+}
+
+body {
+    @apply bg-black;
+}
+
+@theme {
+    --fant-fancy: "Old Standard TT", serif;
+    --font-body:"Roboto", serif;
+    --font-display: "Exo 2", serif;
+
+    --color-acent: oklch(90.5% 0.182 98.111);
+    --color-secondary-text: oklch(70.7% 0.022 261.325);
+    --color-acent-hover: oklch(94.5% 0.182 98.111)
+}
